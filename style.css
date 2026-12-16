@@ -9,6 +9,7 @@ body {
   font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
   background-color: #ffffff;
   color: #222222;
+  font-size: 16px;
   line-height: 1.7;
   letter-spacing: 0.03em;
   -webkit-font-smoothing: antialiased;
@@ -42,16 +43,16 @@ header {
 }
 
 .site-title {
-  font-size: 20px;
-  font-weight: 600;
+  font-size: 26px;
+  font-weight: 700;
   letter-spacing: 0.08em;
 }
 
 nav ul {
   list-style: none;
   display: flex;
-  gap: 24px;
-  font-size: 14px;
+  gap: 28px;
+  font-size: 16px;
 }
 
 nav a.active {
@@ -75,7 +76,7 @@ nav a.active {
 
 .caption {
   margin-top: 16px;
-  font-size: 13px;
+  font-size: 14px;
   color: #666666;
 }
 
@@ -102,7 +103,7 @@ nav a.active {
 
 .art-info {
   margin-top: 12px;
-  font-size: 13px;
+  font-size: 14px;
   color: #555555;
 }
 
@@ -114,7 +115,7 @@ nav a.active {
 /* About & Contactページ：テキスト中心の余白設計 */
 .text-section {
   max-width: 640px;
-  font-size: 15px;
+  font-size: 16px;
 }
 
 .text-section p {
@@ -137,6 +138,13 @@ nav a.active {
   }
   header {
     margin-bottom: 45px;
+  }
+  .site-title {
+    font-size: 22px;
+  }
+  nav ul {
+    gap: 18px;
+    font-size: 15px;
   }
   .art-grid {
     grid-template-columns: 1fr;
