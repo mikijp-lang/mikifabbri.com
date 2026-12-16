@@ -10,14 +10,13 @@ Built with a minimalist static HTML/CSS structure to keep the focus on the artwo
 
 ## Structure / ファイル構成
 
-```text
-├── index.html      # Main page (Featured artwork / 代表作)
-├── art.html        # Art gallery (All works / 作品一覧)
-├── about.html      # Artist bio & exhibitions (プロフィール・展示歴)
-├── contact.html    # Contact information & SNS (連絡先)
-├── style.css       # Shared stylesheet (全ページ共通デザイン)
-├── README.md       # Project documentation (このファイル)
-└── images/         # Artwork image files (作品画像フォルダ)
+* `index.html` — Main page (Featured artwork / 代表作)
+* `art.html` — Art gallery (All works / 作品一覧)
+* `about.html` — Artist bio & exhibitions (プロフィール・展示歴)
+* `contact.html` — Contact information & SNS (連絡先)
+* `style.css` — Shared stylesheet (全ページ共通デザイン)
+* `README.md` — Project documentation (このファイル)
+* `images/` — Artwork image files (作品画像フォルダ)
 
 ---
 
