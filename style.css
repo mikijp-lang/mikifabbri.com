@@ -80,10 +80,12 @@ nav a.active {
 }
 
 /* Artページ：シンプルな作品グリッド */
+/* Artページ：シンプルな作品グリッド（2列） */
+
 .art-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 50px 35px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px 45px;
 }
 
 .art-item img {
