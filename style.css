@@ -42,8 +42,8 @@ header {
 }
 
 .site-title {
-  font-size: 22px;
-  font-weight: 700;
+  font-size: 20px;
+  font-weight: 600;
   letter-spacing: 0.08em;
 }
 
@@ -79,19 +79,25 @@ nav a.active {
   color: #666666;
 }
 
-/* Artページ：シンプルな作品グリッド */
-/* Artページ：シンプルな作品グリッド（2列） */
-
+/* Artページ：シンプルな作品グリッド（2列・サイズ調整版） */
 .art-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 60px 45px;
+  gap: 70px 60px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.art-item {
+  text-align: center;
 }
 
 .art-item img {
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 420px;
   height: auto;
-  display: block;
+  display: inline-block;
 }
 
 .art-info {
