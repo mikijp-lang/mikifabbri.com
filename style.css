@@ -1,0 +1,137 @@
+/* ベース設定 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+  line-height: 1.7;
+  letter-spacing: 0.03em;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: #222222;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.5;
+}
+
+/* 全体コンテナ */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 30px 100px;
+}
+
+/* ヘッダー・横並びメニュー */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 70px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.site-title {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+}
+
+nav a.active {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+/* Mainページ：代表作1点を大きく見せる */
+.main-artwork {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.main-artwork img {
+  max-width: 100%;
+  max-height: 72vh;
+  width: auto;
+  height: auto;
+  display: inline-block;
+}
+
+.caption {
+  margin-top: 16px;
+  font-size: 13px;
+  color: #666666;
+}
+
+/* Artページ：シンプルな作品グリッド */
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 50px 35px;
+}
+
+.art-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.art-info {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #555555;
+}
+
+.art-title {
+  color: #222222;
+  font-weight: 500;
+}
+
+/* About & Contactページ：テキスト中心の余白設計 */
+.text-section {
+  max-width: 640px;
+  font-size: 15px;
+}
+
+.text-section p {
+  margin-bottom: 24px;
+}
+
+.contact-list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.contact-list li {
+  margin-bottom: 14px;
+}
+
+/* スマホ向け調整 */
+@media (max-width: 600px) {
+  .container {
+    padding: 35px 20px 80px;
+  }
+  header {
+    margin-bottom: 45px;
+  }
+  .art-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
