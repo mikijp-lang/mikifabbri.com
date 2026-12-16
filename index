@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miki Fabbri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="site-title"><a href="index.html">Miki Fabbri</a></div>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Main</a></li>
+          <li><a href="art.html">Art</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main-artwork">
+      <!-- imagesフォルダに入れた画像ファイル名に変更してください -->
+      <img src="images/main-work.jpg" alt="Featured Artwork">
+      <p class="caption">Title of Work, 2026 — Oil on canvas</p>
+    </main>
+  </div>
+</body>
+</html>
