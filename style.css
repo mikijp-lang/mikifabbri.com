@@ -1,5 +1,7 @@
 /* ベース設定 */
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -134,11 +136,16 @@ nav a.active {
 
 /* フッター */
 footer {
+  width: 100%;
   text-align: center;
   margin-top: 100px;
   padding-bottom: 40px;
   font-size: 13px;
   color: #888888;
+}
+
+footer p {
+  text-align: center;
 }
 
 /* スマホ向け調整 */
